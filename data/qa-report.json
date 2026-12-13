@@ -1,26 +1,23 @@
 {
   "expectedBerlinBrandenburg": 49,
-  "built": 58,
+  "built": 60,
   "selfHealed": [
     "RB27",
     "RB73",
     "RB74",
-    "RB91",
     "RB92",
     "RE15"
   ],
   "missing": [
-    "RB20",
-    "RB23",
     "RB34",
     "RB66",
-    "RE13"
+    "RE30"
   ],
   "filtered": [
     {
-      "ref": "RB31",
-      "name": "RB31: Elsterwerda-Biehla → Dresden, Bahnhof Friedrichstadt",
-      "note": "listed only as out-of-state on Wikipedia"
+      "ref": "RE9",
+      "name": "RE9: Cottbus, Hauptbahnhof → Angermünde",
+      "note": "not on the Berlin-Brandenburg list"
     }
   ]
 }
