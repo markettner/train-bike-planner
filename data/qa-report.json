@@ -2,7 +2,6 @@
   "expectedBerlinBrandenburg": 49,
   "built": 60,
   "selfHealed": [
-    "RB27",
     "RB73",
     "RB74",
     "RB92",
@@ -17,6 +16,11 @@
     {
       "ref": "RE9",
       "name": "RE9: Cottbus, Hauptbahnhof → Angermünde",
+      "note": "not on the Berlin-Brandenburg list"
+    },
+    {
+      "ref": "RE32",
+      "name": "RE32: Wittenberge → Stendal, Hauptbahnhof",
       "note": "not on the Berlin-Brandenburg list"
     }
   ]
