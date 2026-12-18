@@ -1,6 +1,6 @@
 {
   "expectedBerlinBrandenburg": 49,
-  "built": 60,
+  "built": 58,
   "selfHealed": [
     "RB73",
     "RB74",
@@ -15,8 +15,13 @@
   "filtered": [
     {
       "ref": "RE9",
-      "name": "RE9: Cottbus, Hauptbahnhof → Angermünde",
+      "name": "RE9: Angermünde → Flughafen BER",
       "note": "not on the Berlin-Brandenburg list"
+    },
+    {
+      "ref": "RE14",
+      "name": "RE14: Falkenberg/E. → Roßlau",
+      "note": "listed only as out-of-state on Wikipedia"
     },
     {
       "ref": "RE32",
