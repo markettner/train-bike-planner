@@ -1,15 +1,19 @@
 {
   "expectedBerlinBrandenburg": 49,
-  "built": 60,
+  "built": 57,
   "selfHealed": [
+    "RB27",
     "RB73",
     "RB74",
     "RB92",
     "RE15"
   ],
   "missing": [
+    "RB20",
+    "RB23",
     "RB34",
     "RB66",
+    "RE13",
     "RE30"
   ],
   "filtered": [
@@ -17,11 +21,6 @@
       "ref": "RE9",
       "name": "RE9: Angermünde → Flughafen BER",
       "note": "not on the Berlin-Brandenburg list"
-    },
-    {
-      "ref": "RE14",
-      "name": "RE14: Falkenberg/E. → Roßlau",
-      "note": "listed only as out-of-state on Wikipedia"
     }
   ]
 }
